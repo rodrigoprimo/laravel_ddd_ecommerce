@@ -60,7 +60,7 @@ idea or a team agreement than exact project structure. And that's why I've imple
 
 - DDD structure
 - Separate [Development](https://github.com/InfluxOW/laravel_ddd_ecommerce/blob/master/docker-compose.yml), [Testing](https://github.com/InfluxOW/laravel_ddd_ecommerce/blob/master/docker-compose.test.yml) and [CI](https://github.com/InfluxOW/laravel_ddd_ecommerce/blob/master/docker-compose.ci.yml) Infrastructure
-- Git Hooks with Code Style ([PHPCS](https://github.com/squizlabs/PHP_CodeSniffer), [Laravel Pint](https://github.com/laravel/pint)) and Code Quality ([PHPStan](https://github.com/phpstan/phpstan)) analysis
+- Git Hooks with Code Style ([PHPCS](https://github.com/PHPCSStandards/PHP_CodeSniffer), [Laravel Pint](https://github.com/laravel/pint)) and Code Quality ([PHPStan](https://github.com/phpstan/phpstan)) analysis
 - Fast CI at GitHub Actions:
     - caching dependencies and check's results
     - building, caching and pushing Docker images to the Docker Hub
